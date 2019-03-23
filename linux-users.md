@@ -1,11 +1,6 @@
-# Linux Users Managment
+# Linux Users Management
 
-#### Contents
-- [Add New Users](#add-new-users)
-- [Add User to Group](#add-user-to-group)
-- [Delete Users](#delete-users)
-- [Change Current User](#change-current-user)
-- [References](#references)
+[TOC]
 
 ## Add New Users
 
